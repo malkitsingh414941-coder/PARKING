@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Admin Dashboard</title>
+
+<style>
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body{
+  min-height: 100vh;
+  
+  display: flex;
+  background-image: url('park.jpg');
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 0;
+}
+
+/* Container */
+.container{
+  width: 90%;
+  max-width: 1000px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 25px rgba(255,255,0,0.4);
+  backdrop-filter: blur(12px);
+  color: #fff;
+}
+
+/* Heading */
+header h1{
+  color: #ffd700;
+  text-shadow: 0 0 15px #ffd700;
+  font-size: 32px;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+header p{
+  color: #fff;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+/* Table Styling */
+table{
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+th, td{
+  padding: 12px 15px;
+  border: 1px solid rgba(255,255,255,0.2);
+  text-align: center;
+}
+
+th{
+  background: rgba(255,255,0,0.2);
+  color: #ffd700;
+  text-shadow: 0 0 6px #ffd700;
+}
+
+tr:nth-child(even){
+  background: rgba(255,255,255,0.05);
+}
+
+tr:hover{
+  background: rgba(255,255,0,0.1);
+  box-shadow: 0 0 15px #ffd700 inset;
+  transform: scale(1.01);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Buttons */
+.btn{
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  background: #ffd700;
+  color: black;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 20px #ffd700;
+}
+
+.btn:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 30px #ffd700;
+}
+
+/* Back Link */
+.back-link{
+  display: block;
+  text-align: center;
+  color: #ffd700;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 20px;
+  text-shadow: 0 0 8px #ffd700;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <header>
+    <h1>Admin Dashboard</h1>
+    <p>Monitor Parking Slots & Bookings</p>
+  </header>
+
+  <!-- Table for Bookings -->
+  <table>
+    <thead>
+      <tr>
+        <th>Full Name</th>
+        <th>Vehicle No</th>
+        <th>Vehicle Type</th>
+        <th>Slot</th>
+        <th>Date</th>
+        <th>Entry</th>
+        <th>Exit</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>John Doe</td>
+        <td>KA-09-1234</td>
+        <td>Car</td>
+        <td>Slot 1</td>
+        <td>03/12/2025</td>
+        <td>10:00 AM</td>
+        <td>12:00 PM</td>
+        <td><button class="btn">Delete</button></td>
+      </tr>
+      <tr>
+        <td>Jane Smith</td>
+        <td>KA-10-5678</td>
+        <td>Bike</td>
+        <td>Slot 2</td>
+        <td>03/12/2025</td>
+        <td>11:00 AM</td>
+        <td>01:00 PM</td>
+        <td><button class="btn">Delete</button></td>
+      </tr>
+      <!-- Add more rows as needed -->
+    </tbody>
+  </table>
+
+  <a href="dashboard.html" class="back-link">⬅ dashboard</a>
+</div>
+
+</body>
+</html>
